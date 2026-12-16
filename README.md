@@ -13,4 +13,3 @@ O formulário prepara uma mensagem no seu dispositivo. Copiar o texto não envia
 ## Créditos
 
 © 2026 Davi Marinho. Todos os direitos reservados sobre o trabalho autoral. Marcas, imagens e bibliotecas de terceiros permanecem sob os direitos dos seus titulares. Projeto demonstrativo independente.
-

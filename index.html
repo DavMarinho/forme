@@ -1,0 +1,197 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FORME — Imóveis no Rio de Janeiro</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--a);color:var(--b);font:16px/1.55 Arial,sans-serif}button,input,select,a{font:inherit;color:inherit;accent-color:var(--c)}button,a,select{cursor:pointer;text-decoration:none}button,select,dialog{padding:11px 17px;border:1px solid color-mix(in srgb,currentColor 35%,transparent);background:var(--a);color:var(--b)}button:hover,a:hover{text-decoration:underline;text-underline-offset:5px}button.on,.cta{padding:13px 21px;background:var(--c);color:var(--a);border:0;display:inline-block}header,nav,.row,footer,.tools,.tabs{display:flex;gap:15px;align-items:center;flex-wrap:wrap}header,footer,.row{justify-content:space-between}header,footer{padding:18px 5%;border-block:1px solid color-mix(in srgb,currentColor 20%,transparent)}nav{gap:2vw;font-size:14px}.brand{font-size:30px;font-weight:900;letter-spacing:-.06em}section{padding:5vw}h1,h2,h3,p{margin:0}h1,h2,h3{font:normal clamp(48px,6vw,105px)/1.03 Georgia;letter-spacing:-.055em;text-wrap:balance}h2{font-size:clamp(38px,4.3vw,75px)}h3{font-size:clamp(28px,2.6vw,48px)}p{margin:18px 0;max-width:58ch}small,.tag{display:block;font:13px/1.5 monospace;letter-spacing:.085em;text-transform:uppercase;margin:14px 0;color:var(--c)}.split{display:grid;grid-template-columns:1fr 1fr;gap:4vw;align-items:center}.image{aspect-ratio:1.5;background-size:202% 202%;background-position:var(--p);background-image:var(--img)}.tabs,.tools{gap:8px;margin:18px 0}.tabs button,.tools button,nav button{font-size:14px;padding:9px 14px;border-radius:32px}dialog{width:min(94vw,640px);padding:26px}dialog::backdrop{background:#0009}dialog a{display:block;border-bottom:1px solid;padding:12px 0;font:32px Georgia}details{padding:18px 0;border-top:1px solid}summary{cursor:pointer;font-size:20px}input[type=range]{width:100%;margin:16px 0}#stage{height:clamp(340px,53vh,720px);touch-action:none;cursor:grab}#stage canvas{filter:drop-shadow(0 18px 14px #0003)}.tools{justify-content:center}.lab{display:grid;grid-template-columns:62% 1fr;gap:3vw;align-items:center}.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:24px 0}.facts div{border-top:1px solid;padding:12px 0}.facts b{display:block;font:26px Georgia}.facts span{font-size:14px}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2vw;margin:32px 0}.fine{font-size:14px}article p{font-size:15px}#room[hidden],[hidden]{display:none!important}button:focus-visible,a:focus-visible{outline:3px solid var(--c);outline-offset:3px}@media(max-width:780px){.split,.grid,.lab{grid-template-columns:100%;gap:26px}nav a{display:none}section{padding:40px 5%}.grid{gap:44px}.facts b{font-size:22px}.tools button{padding:8px 10px}#stage{height:80vw;min-height:240px}.row{gap:8px}header{padding-block:12px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.quote{padding:14px 0;margin:12px 0;border-block:1px solid #85634544}#price,#planPrice{font:normal clamp(27px,2.4vw,46px)/1.1 Georgia;letter-spacing:-.04em}#price{margin:6px 0}#priceNote,#visitPrice{font:14px/1.45 Arial;display:block}#visitPrice{margin:9px 0;text-transform:none;letter-spacing:0}#viewPrice{font:clamp(21px,2vw,32px)/1.3 Georgia;margin-bottom:16px}#planPrice small{display:block;margin-bottom:8px;letter-spacing:.09em;font:12px Arial}#unit[hidden]{display:none}</style><style>:root{--a:#F7F4EF;--b:#2B2D33;--c:#B4502B}
+#facade{display:grid;grid-template-columns:min(56vw,89svh) 1fr;padding:0;overflow:hidden;align-items:center}aside{min-width:0}#facade aside{padding:3vw 5vw}#tower{position:relative;aspect-ratio:1;background:url(tower.png) center/cover;touch-action:none;cursor:crosshair;transition:transform .6s,opacity .6s}#tower.inside{transform:scale(4);opacity:.12}#line{position:absolute;left:32%;width:36%;height:3.91%;background:#ffe19688;border-block:1px solid white;box-shadow:0 0 21px #ffdd88}#line:after{content:'';position:absolute;top:50%;left:100%;width:89%;height:1px;background:white}#level{font:32px Georgia}#room{background:#ede6db}#vista{background:var(--b);color:var(--a)}#pano{height:clamp(300px,40vw,630px);background:url(views.png) 50% 50%;background-size:auto 310%;cursor:grab;touch-action:pan-y;position:relative;overflow:hidden;margin-top:26px}#pano:after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 81%,#292828 81% 82%,#7094af25 82%),linear-gradient(90deg,#171719 0 1%,transparent 1% 99%,#171719 99%);pointer-events:none}#vista button:not(.on){color:var(--a);background:transparent}#vista input{width:min(360px,75vw)}#vista small{color:inherit}#room .tools button{background:transparent}.image{margin-bottom:20px}#houses article:last-child .image{background-image:url(sheet.png)}.price{font:26px Georgia}#facade button{margin:4px 4px 4px 0}#facade h1{font-size:clamp(46px,5vw,92px)}@media(max-width:780px){#facade{grid-template-columns:1fr}#facade aside{padding:26px 5%}#facade h1{font-size:44px}.facts{margin:12px 0}#room{display:flex;flex-direction:column}#room>div{width:100%}#pano{height:60vh}}.image{background-image:url(homes.png)}.inside{background-image:url(interior.png)}.cover{display:block;width:100%;border:0;transition:background-size .6s}.cover:hover{background-size:211% 211%}
+#list article{display:flex;flex-direction:column;align-items:start}.link{border:0;border-bottom:1px solid;padding:10px 0;color:var(--c)}.cardlink{display:flex;width:100%;justify-content:space-between;margin-top:auto;border-top:1px solid;border-bottom:none;font:22px Georgia}
+#house{width:min(800px,95vw);padding:0 clamp(15px,3vw,42px) 30px;max-height:92svh}#house>.row:first-child{position:sticky;top:0;background:var(--a);padding-block:8px}body:has(dialog[open]){overflow:hidden}dl .row{border-top:1px solid #2b2d332b;padding:8px 0}dd{margin:0}#about,#office{border-top:1px solid #2b2d332b}#office{background:#ede6db}#contact{background:var(--b);color:var(--a)}#contact small{color:#edab8d}form{display:grid;grid-template-columns:1fr 1fr;gap:18px;min-width:0}form label{font-size:14px;min-width:0}form select,textarea{width:100%;padding:12px;font:16px Arial;display:block;margin-top:6px;border:0;background:var(--a);color:var(--b)}textarea{resize:vertical;line-height:1.45;margin-bottom:12px}.wide{grid-column:1/-1}#menu{display:none}#stage canvas{display:block}#tower{touch-action:pan-y}#room>div{min-width:0}
+@media(max-width:860px){#menu{display:block}nav{display:none}nav.open{display:grid;width:100%;gap:12px;padding:10px 0}nav.open a{display:block;padding:8px}form{grid-template-columns:100%}#list article{min-width:0}#photo{margin-bottom:14px}#facade aside{padding-block:32px}}
+</style><body><header><a class="brand" href="#">FORME</a><button id="menu" aria-expanded="false">Menu</button><nav><a href="#facade">Torre Atlântica</a><a href="#vista">Vista da varanda</a><a href="#houses">Casas</a><a href="#about">Sobre nós</a><a href="#office">Loja Leblon</a><a href="#contact" class="cta">Contato ↗</a></nav></header>
+<section id="facade"><div id="tower" role="img" aria-label="Escolha o andar da torre"><i id="line"></i></div><aside><small>Botafogo &nbsp; / &nbsp; Rio de Janeiro</small><h1>Torre Atlântica</h1><p>Escolha um andar na fachada para conhecer a planta e a vista da varanda.</p><div class="row"><span id="level"></span><b id="type"></b></div><input id="floor" aria-label="Andar" type="range" min="1" max="22"><div class="facts" id="facts"></div><div class="quote" aria-live="polite"><small id="priceTitle">Valor de venda</small><div id="price">R$ 6.910.000</div><span id="priceNote"></span></div><p class="fine" id="desc"></p><button class="cta" id="visit">Explorar planta 3D</button><a href="#vista">Ver a vista</a><p><button onclick="contact(0)">Planejar visita ↗</button></p><p class="fine">Portfólio conceitual. Imóveis, preços e imagens ilustrativos.</p></aside></section>
+<section id="room" hidden class="lab" data-lab="flat"><div><div id="stage"></div><div class="tools"><button id="spin">Girar</button><button id="minus" aria-label="Afastar">−</button><button id="plus" aria-label="Aproximar">+</button><button id="center">Recentrar</button><button id="snap">Salvar PNG</button></div></div><aside><small id="apt"></small><h2 id="story"></h2><div class="quote" id="planPrice"></div><p id="distribution"></p><div class="tabs" id="upper"><button id="lower">Piso inferior</button><button id="higher">Piso superior</button></div><p class="fine">Arraste para girar. Maquete mobiliada sem escala executiva.</p><a class="cta" href="#vista">Olhar pela varanda</a> <button id="return">Fachada</button></aside></section>
+<section id="vista"><small>Varanda · simulação panorâmica</small><div class="row"><h2 id="horizon"></h2><label>Andar <input id="height" type="range" min="1" max="22"></label></div><div id="viewPrice" aria-live="polite"></div><div id="pano"></div><div class="row"><div class="tabs" id="directions"><button>Morros</button><button>Baía</button><button>Mar</button></div><button onclick="$('visit').click()">Planta deste andar</button></div><p class="fine">Arraste na horizontal. Três panoramas gerados por IA representam as faixas do 1º ao 7º, do 8º ao 15º e do 16º ao 22º. A direção e o enquadramento são simulados.</p></section>
+<section class="split"><div class="image"></div><div><small>O edifício</small><h2>Da copa das árvores à baía.</h2><p>O living se abre para uma varanda contínua. Os dormitórios ficam na ala mais reservada da planta. Nos dois últimos andares, uma escada interna conecta a área íntima ao terraço privativo.</p><details open><summary>Lazer e serviços</summary><p>Piscina com raia, sauna, academia, sala de reuniões, bicicletário e jardim comum no térreo.</p></details><details><summary>Materiais e acabamentos</summary><p>Piso de madeira nos quartos, pedra natural na área social, esquadrias de piso a teto e brises de madeira na fachada.</p></details><details><summary>Condomínio estimado</summary><p>De R$ 1.850 a R$ 4.900 por mês, conforme a tipologia. Valores fictícios para demonstração.</p></details></div></section>
+<section class="split"><div><small>21º e 22º · uma única residência</small><h2>Cobertura duplex</h2><p>412 m², quatro quartos e quatro vagas. O piso inferior recebe os dormitórios e a sala íntima. A escada leva à cozinha gourmet, ao terraço com piscina e à sala de jantar.</p><button class="cta" onclick="window.pickFloor(21);$('visit').click()">Conhecer os dois pisos</button></div><div class="image" style="--p:100% 0"></div></section>
+<section id="houses"><small>Imóveis à venda / Rio de Janeiro</small><h2>Casas no Rio</h2><div class="grid" id="list"></div></section><section id="about" class="split">
+<div><small>Sobre nós &nbsp; / &nbsp; FORME</small><h2>Um endereço começa com uma conversa.</h2>
+<p>Somos uma imobiliária independente com base no Leblon. Selecionamos casas e apartamentos na Zona Sul e na Barra da Tijuca para quem quer conhecer cada detalhe antes de decidir.</p>
+<p>Onde bate o sol na hora do café? Dá para trabalhar em silêncio enquanto as crianças brincam? Perguntas como essas orientam a primeira conversa e a escolha dos imóveis que levamos à visita.</p></div>
+<div><details open><summary>Para quem busca um imóvel</summary><p>Começamos pelo orçamento, pela rotina e pelos bairros de interesse. Preparamos uma seleção curta com plantas, custos mensais e horários de visita que permitam avaliar a luz e o movimento da rua.</p></details>
+<details><summary>Para quem deseja vender</summary><p>Visitamos o imóvel para conhecer a reforma, a conservação e as particularidades do terreno. Comparamos imóveis semelhantes, propomos uma faixa de preço e combinamos quais ambientes podem aparecer nas imagens.</p></details>
+<details><summary>Visitas privadas e a distância</summary><p>Reservamos um horário por família. Por vídeo, percorremos também a entrada, a garagem, as áreas de serviço e os acessos. Os endereços completos das residências são compartilhados na confirmação.</p></details>
+<details><summary>Da proposta à entrega das chaves</summary><p>Registramos os itens que ficam no imóvel, o prazo de desocupação e as condições discutidas. Organizamos a documentação para análise das partes e acompanhamos a vistoria final.</p></details></div></section>
+<section class="split" id="office"><div class="inside image" role="img" aria-label="Fachada ilustrativa da loja FORME no Leblon"></div>
+<div><small>Loja Leblon &nbsp; / &nbsp; Rio de Janeiro</small><h2>Conheça a nossa casa.</h2>
+<p>Na loja, você pode abrir as plantas na mesa, comparar os custos das opções favoritas e montar um roteiro de visitas com um consultor.</p>
+<p>Av. Ataulfo de Paiva, 820 · Loja 01<br>Leblon, Rio de Janeiro — RJ</p>
+<p>Segunda a sexta, das 9h às 18h<br>Sábado, das 10h às 14h, com hora marcada</p>
+<a class="link" href="https://www.google.com/maps/search/?api=1&query=Avenida+Ataulfo+de+Paiva+Leblon+Rio+de+Janeiro" target="_blank" rel="noopener">Ver a avenida no mapa ↗</a>
+<p class="fine">Loja fictícia. O mapa mostra a região de referência.</p></div></section>
+<section class="split" id="contact"><div><small>Contato &nbsp; / &nbsp; Atendimento privado</small><h2>Vamos marcar uma visita?</h2><p>Escolha o imóvel e conte o que gostaria de ver. Você pode preparar uma mensagem para uma visita presencial, uma chamada de vídeo ou uma conversa na loja.</p><p>atendimento@forme.example<br>+55 (21) 0000-0000</p><p class="fine">Demonstração de portfólio. Os contatos são fictícios. A mensagem fica no seu dispositivo e não gera uma reserva.</p></div>
+<form id="request"><label>Seu interesse<select id="choice"><option>Torre Atlântica</option><option>Casa Pátio</option><option>Casa Mirante</option><option>Casa Pedra</option><option>Encontrar outro imóvel</option><option>Vender meu imóvel</option></select></label>
+<label id="unit">Andar da torre<select id="unitSelect"></select><span id="visitPrice"></span></label>
+<label>Atendimento<select id="mode"><option>Visita ao imóvel</option><option>Conversa na loja</option><option>Videochamada</option></select></label>
+<label>Horário de preferência<select id="time"><option>Segunda a sexta, pela manhã</option><option>Segunda a sexta, à tarde</option><option>Sábado, das 10h às 14h</option></select></label>
+<label class="wide">O que gostaria de saber? <textarea id="note" rows="2" maxlength="500" placeholder="Por exemplo, quais móveis ficam na casa?"></textarea></label>
+<button class="cta wide">Preparar mensagem ↗</button>
+<div class="wide" id="result" hidden><label>Mensagem pronta<textarea id="msg" readonly rows="5"></textarea></label><button type="button" id="copy">Copiar mensagem</button> <span id="feedback" role="status"></span></div></form></section>
+<footer><a class="brand" href="#">FORME</a><span class="fine">Portfólio de Davi · Imobiliária, endereços e valores fictícios · Imagens criadas com IA</span><a href="#">Voltar ao topo ↑</a></footer>
+<dialog id="house" aria-labelledby="name"><div class="row"><small id="ref"></small><button onclick="$('house').close()">Fechar ×</button></div><div id="photo" class="image inside" role="img"></div><div class="row"><h2 id="name"></h2><span class="price" id="cost"></span></div><div id="spec"></div><button id="book" class="cta">Planejar visita ↗</button></dialog>
+<script>const $=id=>document.getElementById(id);</script><script>const homes=[['Casa Pátio','Barra da Tijuca','0 100%',342,3,3,'5.850.000','Uma casa térrea com jardim interno, piscina e varanda gourmet.','Terreno de 680 m² · 4 banheiros · escritório · despensa. A suíte principal abre para o pátio protegido pela copa do flamboyant.'],['Casa Mirante','Joá','100% 100%',576,5,4,'12.900.000','Dois pavimentos sobre a encosta, piscina de borda infinita e vista para a baía.','Terreno de 980 m² · 7 banheiros · elevador · adega. Uma sala envidraçada ocupa o volume em balanço sobre o jardim.'],['Casa Pedra','São Conrado','0 100%',468,4,4,'8.750.000','Concreto aparente, madeira e uma varanda contínua orientada para as montanhas.','Terreno de 840 m² · 6 banheiros · sauna · piscina. O acesso passa por um jardim estreito antes de se abrir para o terraço.']]
+const extra=[
+['100% 0',680,2,4,'1.420','11.800','O escritório fica junto à entrada, o que permite receber clientes sem atravessar a área íntima. Na outra ponta, portas de correr unem a sala ao jardim e à bancada da varanda gourmet.','Faça o caminho da garagem até a cozinha e veja como a despensa se conecta à área de serviço.'],
+['0 100%',980,5,7,'2.650','28.400','O elevador liga os dois pavimentos. A cozinha se abre para a sala de jantar e a adega fica ao lado da escada. No andar reservado, as cinco suítes têm vista para a encosta.','Reserve o fim da tarde para observar a mudança da luz através da fachada de vidro.'],
+['100% 100%',840,4,6,'1.960','19.600','Os painéis de madeira regulam a entrada de luz na sala. A varanda acompanha a piscina até a sauna, com acesso independente para quem volta da praia.','Abra os painéis da sala e compare a privacidade da varanda com a da área de banho.']]
+$('list').innerHTML=homes.map(([n,b,p,m,q,v,r,t],i)=>'<article><button class="image cover" aria-label="Abrir ficha de '+n+'" style="background-position:'+p+'"></button><small>'+b+' / F–10'+(i+1)+'</small><h3>'+n+'</h3><p>'+m+' m² · '+q+' quartos · '+v+' vagas</p><b>R$ '+r+'</b><p>'+t+'</p><button class="link cardlink">Conhecer a casa <span>↗</span></button></article>').join('')
+function contact(i){$('choice').selectedIndex=i;update();location.hash='contact';$('contact').scrollIntoView()}
+document.querySelectorAll('#list article').forEach((a,i)=>a.querySelectorAll('button').forEach(btn=>btn.onclick=()=>{
+const [n,b,p,m,q,v,r,t,d]=homes[i],[pos,lot,s,bath,cond,tax,story,tip]=extra[i]
+$('ref').textContent=b+' / F–10'+(i+1);$('name').textContent=n;$('cost').textContent='R$ '+r
+$('photo').style.backgroundPosition=pos;$('photo').setAttribute('aria-label','Interior da '+n)
+$('spec').innerHTML='<p>'+d+'</p><p>'+story+'</p><dl>'+Object.entries({'Área construída':m+' m²','Terreno':lot+' m²','Quartos':q+' ('+s+' suítes)','Banheiros':bath,'Garagem':v+' vagas','Condomínio mensal':'R$ '+cond,'IPTU anual':'R$ '+tax}).map(([a,b])=>'<div class="row"><dt>'+a+'</dt><dd>'+b+'</dd></div>').join('')+'</dl><small>Durante a visita</small><p>'+tip+'</p>'
+$('book').onclick=()=>{$('house').close();contact(i+1)};$('house').showModal();$('house').scrollTop=0
+}))
+window.towerPrice=function(n){
+ const duplex=n>=21,area=n<8?154:n<16?198:n<21?244:412
+ const total=duplex?12400000:(n<8?3150000:n<16?4320000:6100000)+45000*n
+ const money=v=>'R$ '+Math.round(v).toLocaleString('pt-BR')
+ const label=duplex?'Cobertura duplex · 21º e 22º':n+'º andar'
+ $('priceTitle').textContent='Valor de venda · '+label
+ $('price').textContent=money(total)
+ $('priceNote').textContent=money(total/area)+'/m² · '+(duplex?'Valor total dos dois pisos, com terraço e piscina.':'A vista acrescenta R$ 45.000 por andar na mesma planta.')
+ $('planPrice').innerHTML='<small>'+label+'</small>'+money(total)
+ $('viewPrice').textContent=label+' · '+money(total)
+ $('visitPrice').textContent=label+' · '+money(total)
+}
+window.towerPrice(18)
+$('unitSelect').innerHTML=Array.from({length:22},(_,i)=>'<option value="'+(i+1)+'">'+(i+1)+'º andar'+(i>=20?' · Duplex':'')+'</option>').join('')
+function update(){let i=$('choice').selectedIndex;$('unit').hidden=i!==0;$('mode').options[0].disabled=i>3;if(i>3&&$('mode').selectedIndex===0)$('mode').selectedIndex=1;$('result').hidden=true}
+$('choice').onchange=update;$('unitSelect').onchange=()=>window.pickFloor(+$('unitSelect').value)
+$('request').oninput=()=>$('result').hidden=true
+$('request').onsubmit=e=>{e.preventDefault();$('msg').value='Olá, equipe FORME! Meu interesse é '+$('choice').value+($('choice').selectedIndex===0?' ('+$('visitPrice').textContent+')':'')+'. Atendimento desejado — '+$('mode').value+'. '+$('time').value+'. '+$('note').value.trim();$('feedback').textContent='';$('result').hidden=false;$('result').scrollIntoView({block:'nearest'})}
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('msg').value);$('feedback').textContent='Copiada!'}catch{$('msg').select();$('feedback').textContent='Use a opção Copiar.'}}
+$('menu').onclick=()=>{$('menu').setAttribute('aria-expanded',document.querySelector('nav').classList.toggle('open'))}
+document.querySelector('nav').onclick=()=>{document.querySelector('nav').classList.remove('open');$('menu').setAttribute('aria-expanded','false')}
+
+let angle=52,x0;function pan(x){angle=Math.max(0,Math.min(100,x));$('pano').style.backgroundPositionX=angle+'%';Array.from($('directions').children).forEach((el,i)=>el.classList.toggle('on',i===(angle<30?0:angle>70?2:1)))}
+Array.from($('directions').children).forEach((el,i)=>el.onclick=()=>pan([2,52,96][i]));pan(52)
+$('pano').onpointerdown=e=>{e.currentTarget.setPointerCapture(e.pointerId);x0=[angle,e.clientX]};$('pano').onpointermove=e=>{if(e.currentTarget.hasPointerCapture(e.pointerId))pan(x0[0]+(x0[1]-e.clientX)*.18)}</script><script src="three.js"></script><script>(()=>{
+const T=THREE,pi=Math.PI,{sin,cos}=Math,kind=document.querySelector('[data-lab]').dataset.lab,car=kind==='car',watch=kind==='watch',flat=kind==='flat',host=$('stage'),scene=new T.Scene(),camera=new T.PerspectiveCamera(30,1,.05,100);
+let r;try{r=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true})}catch{host.textContent='Ative o WebGL 2 do navegador para abrir o modelo 3D.';r={domElement:document.createElement('canvas'),setPixelRatio(){},setSize(){},render(){}};document.querySelector('.tools').hidden=true}
+host.append(r.domElement);r.setPixelRatio(Math.min(devicePixelRatio,1.7));r.toneMapping=T.ACESFilmicToneMapping;r.toneMappingExposure=1.15
+const sky=document.createElement('canvas');sky.width=1024;sky.height=512;let ctx=sky.getContext('2d');ctx.fillStyle='#353844';ctx.fillRect(0,0,1024,512);
+for(let [x,y,w,h,c] of [[0,0,1024,110,'#bbbbbb'],[0,250,1024,60,'#08090e'],[20,110,220,105,'white'],[340,120,42,280,'white'],[480,130,340,50,'white'],[850,60,65,300,'#e1daca'],[0,360,1024,120,'#787878']]){ctx.fillStyle=c;ctx.fillRect(x,y,w,h)}
+scene.environment=new T.CanvasTexture(sky);scene.environment.mapping=T.EquirectangularReflectionMapping;scene.environment.colorSpace=T.SRGBColorSpace;scene.environmentIntensity=1.7
+const light=new T.DirectionalLight(0xffffff,2.4);light.position.set(-3,6,4);scene.add(light,new T.HemisphereLight(0xfffaff,0x888899,1.1))
+let root,spin=false,dirty=true,ax,ay,zoom,drag,drawTime,parts=[],model=0
+const mat=(color,metalness=.1,roughness=.4)=>new T.MeshStandardMaterial({color,metalness,roughness,side:T.DoubleSide}),steel=mat(0xdce5ed,.94,.21),gold=mat(0xdba765,.88,.23),black=mat(0x101218,.25,.37),glass=mat(0x101e2e,.62,.14),rubber=mat(0x101014,0,.83),red=mat(0xcf171d,.42,.15)
+function mesh(g,m,x=0,y=0,z=0,parent=root){let o=new T.Mesh(g,m);o.position.set(x,y,z);parent.add(o);return o}
+function box(m,x,y,z,w,h,d,p=root){return mesh(new T.BoxGeometry(w,h,d),m,x,y,z,p)}
+function disk(m,x,y,z,r,d,p=root){let o=mesh(new T.CylinderGeometry(r,r,d,64),m,x,y,z,p);o.rotation.x=pi/2;return o}
+function ring(m,x,y,z,r,t,p=root){return mesh(new T.TorusGeometry(r,t,10,72),m,x,y,z,p)}
+function layer(z,f){let p=new T.Group();root.add(p);p.position.z=z;parts.push([p,z,f]);return p}
+function beam(m,a,b,t){let u=new T.Vector3(...a),v=new T.Vector3(...b),o=mesh(new T.CylinderGeometry(t,t,u.distanceTo(v),8),m);o.position.lerpVectors(u,v,.5);o.quaternion.setFromUnitVectors(new T.Vector3(0,1,0),v.sub(u).normalize())}
+function plan(){
+const white=mat(0xf3ede1),oak=mat(0xb38359),grey=mat(0xbdb7a9),sage=mat(0x6c8375),linen=mat(0xfff7ef),blue=mat(0x52aeb8),slate=mat(0x494846)
+const B=(x,z,w,d,h,m=white,y=.065)=>box(m,x,y+h/2,z,w,h,d)
+const wall=(x,z,w,d)=>B(x,z,w,d,.83,white)
+const pot=(x,z)=>{B(x,z,.17,.17,.21,oak);for(let j=0;j<8;j++){let o=mesh(new T.SphereGeometry(.052,9,7),sage,x+.075*cos(j*2),.391,z+.075*sin(j*2));o.scale.y=3.7;o.rotation.z=sin(j)*.57}}
+const bed=(x,z,w)=>{B(x,z,w+.13,1.12,.126,oak);B(x,z,w,1.11,.105,linen,.19);B(x,z-.55,w+.03,.068,.46,oak);B(x,z+.151,w,.776,.038,grey,.296);B(x,z+.39,w,.17,.049,sage,.32);for(let q of [-1,1]){B(x+q*w*.237,z-.31,w*.39,.211,.07,linen,.301);B(x+q*(w*.5+.134),z-.36,.176,.2,.228,oak)}}
+const table=(x,z)=>{B(x,z,.57,1.08,.06,oak,.36);for(let s of [-1,1]){B(x,z+s*.39,.36,.08,.31,slate);for(let j of [-1,0,1]){B(x+s*.42,z+j*.36,.27,.25,.18,grey);B(x+s*.55,z+j*.36,.03,.25,.33,oak);disk(white,x+s*.17,.401,z+j*.36,.072,.016).rotation.x=pi/2}}}
+const lounge=(x,z)=>{B(x,z,1.48,1.18,.023,grey);for(let j of [-1,0,1])B(x+j*.45,z-.28,.44,.45,.216,linen);B(x,z-.517,1.42,.09,.39,linen);B(x-.45,z+.094,.44,.41,.19,linen);B(x+.238,z+.168,.63,.35,.155,oak);B(x+.157,z+.181,.18,.112,.02,slate,.221)}
+const stairs=()=>{for(let j=0;j<13;j++)B(2.233,-.062-j*.115,.48,.115,.062+j*.057,oak);beam(slate,[1.983,.41,-.06],[1.983,1.13,-1.45],.015)}
+const kitchen=(x,z)=>{B(x,z,.43,1.19,.33,oak);B(x,z,.47,1.22,.045,white,.39);B(x,z-.29,.29,.36,.02,slate,.435);B(x,z+.29,.27,.26,.02,steel,.435);B(x-.699,z,.314,.94,.35,white)}
+const bath=(x,z)=>{B(x,z,.77,1.13,.025,grey);B(x,z-.4,.68,.29,.267,oak);B(x,z-.4,.43,.23,.062,white,.34);B(x,z+.23,.28,.42,.204,white);wall(x-.42,z,.055,1.23)}
+B(0,0,5.24,3.7,.12,oak,-.06);B(0,0,5.2,3.66,.064,white,0);wall(0,-1.823,5.22,.06);wall(-2.575,-.151,.062,3.35);wall(2.575,-.151,.062,3.35)
+for(let j=0;j<13;j++)B(0,1.27+j*.046,5.15,.043,.025,oak)
+for(let x=-2.55;x<2.6;x+=.51)B(x,1.82,.021,.021,.335,slate)
+B(0,1.82,5.2,.024,.023,slate,.392);pot(-2.255,1.51);pot(2.25,1.51)
+if(model===4){stairs();B(-1.598,-.65,1.68,1.946,.185,oak);B(-1.598,-.65,1.54,1.792,.033,blue,.251);table(.517,.51);kitchen(1.633,-1.062);for(let j=0;j<2;j++){B(-2.05+j*.762,.797,.5,.78,.111,grey);B(-2.05+j*.762,.526,.5,.211,.18,linen)}pot(-.422,-1.46)}
+else{
+let count=[2,3,3,4][model],n=model===3?4.4:model===2?5.1:4.18,step=n/count
+for(let j=0;j<count;j++){let x=-2.55+step*(j+.5);bed(x,-1.126,Math.min(1.16,step*.57));wall(x-step*.5,-1.107,.055,1.393);wall(x-.167,-.368,step-.345,.055);if(step>1.5)B(x+step*.5-.126,-1.084,.18,.994,.624,oak)}
+if(model===3)stairs();else if(model!==2)bath(2.092,-1.122)
+if(model===2){lounge(.057,.56);table(-1.687,.55);kitchen(2.272,.497);pot(-.942,1.29)}
+else{lounge(-1.589,.613);table(.267,.563);if(model===3){B(1.96,.803,.94,.21,.32,oak);pot(1.61,.51)}else kitchen(2.26,.593)}
+}
+root.position.y=-.38;root.scale.x=[.88,.98,1.06,1.045,1.045][model]
+}
+
+function reset(){spin=false;ax=.75;ay=-.56;zoom=1;dirty=true;$('spin').textContent='Girar'}
+function build(){if(root){scene.remove(root);root.traverse(o=>{o.geometry?.dispose();o.material?.map?.dispose();o.material?.dispose()})}root=new T.Group;scene.add(root);parts=[];drawTime=null;plan();dirty=true}
+let prev=0;function render(now=0){
+ if(spin){ay+=Math.min(40,now-prev)*.00054;dirty=true}
+ if(dirty&&host.clientHeight){let a=host.clientWidth/host.clientHeight,dist=11/Math.min(1,a/1.38)/zoom;
+ camera.position.set(0,0,dist);scene.rotation.order='YXZ';scene.rotation.set(ax,ay,0,'XYZ');r.render(scene,camera);dirty=false}
+ prev=now;requestAnimationFrame(render)}
+new ResizeObserver(()=>{let w=host.clientWidth,h=host.clientHeight;if(w*h){r.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();dirty=true}}).observe(host)
+host.onpointerdown=e=>{host.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,ax,ay];spin=false;$('spin').textContent='Girar'}
+host.onpointermove=e=>{if(!drag)return;ay=drag[3]+(e.clientX-drag[0])*.012;ax=Math.max(.18,Math.min(1.55,drag[2]+(e.clientY-drag[1])*.01));dirty=true}
+host.onlostpointercapture=()=>drag=null
+$('spin').onclick=()=>{spin=!spin;$('spin').textContent=spin?'Pausar':'Girar'};$('center').onclick=reset
+$('plus').onclick=()=>{zoom=Math.min(2.2,zoom+.18);dirty=true};$('minus').onclick=()=>{zoom=Math.max(.6,zoom-.18);dirty=true}
+$('snap').onclick=()=>{let a=document.createElement('a');a.download=kind+'.png';a.href=r.domElement.toDataURL();a.click()}
+reset()
+if(flat){
+ let floor=18;
+ function show(n){floor=Math.max(1,Math.min(22,n));model=floor<8?0:floor<16?1:floor<21?2:floor===21?3:4;
+ let h=(22-floor)*3.913+7.06;$('line').style.top=h+'%';$('tower').style.transformOrigin='50% '+(h+2)+'%';
+ let type=['Jardim','Baía','Horizonte','Cobertura duplex','Cobertura duplex'][model],area=[154,198,244,412,412][model];
+ $('type').textContent=type;$('level').textContent=floor+'º andar';$('floor').value=$('height').value=floor;
+ $('horizon').textContent=floor+'º andar · '+type;$('pano').style.backgroundPositionY=([1,50,99,99,99][model]+((floor-1)%7-3)*.18)+'%';
+ window.towerPrice(floor)
+ $('facts').innerHTML=[area+' m²',[2,3,3,4,4][model],[2,2,3,4,4][model]].map((v,i)=>'<div><b>'+v+'</b><span>'+['área privativa','quartos','vagas'][i]+'</span></div>').join('')
+ $('desc').textContent=['Estar com chaise, bancada para refeições e varanda entre as árvores.','Três quartos, cozinha com ilha e sala de jantar para seis.','Sala central, jantar na lateral e quartos com armários junto às divisórias.','Piso íntimo com quatro quartos e acesso interno ao terraço.','Piso social com piscina, espreguiçadeiras e cozinha gourmet.'][model]
+ $('upper').hidden=model<3;$('lower').classList.toggle('on',model===3);$('higher').classList.toggle('on',model===4)
+ $('distribution').textContent=$('desc').textContent;$('apt').textContent=$('level').textContent+' / '+area+' m²'+(model>2?' no total':'');$('story').textContent=model>2?(model===3?'Piso inferior':'Piso superior'):type;
+ $('unitSelect').value=floor;if($('choice').selectedIndex===0)$('result').hidden=true;
+ if(!$('room').hidden)build()
+ }
+ window.pickFloor=show;
+ for(let el of [$('height'),$('floor')])el.oninput=()=>show(+el.value)
+ $('lower').onclick=()=>show(21);$('higher').onclick=()=>show(22)
+ function pick(e){if($('tower').classList.contains('inside'))return;let b=$('tower').getBoundingClientRect();show(22-Math.floor(((e.clientY-b.top)/b.height-.0706)/.03913))}
+ $('tower').onpointermove=pick;$('tower').onpointerdown=pick;
+ $('tower').onclick=$('visit').onclick=()=>{build();reset();$('tower').classList.add('inside');setTimeout(()=>{$('room').hidden=false;$('room').scrollIntoView({behavior:'instant'});$('tower').classList.remove('inside')},550)}
+ $('return').onclick=()=>{$('room').hidden=true;$('facade').scrollIntoView()};show(floor)
+}
+
+build();render()
+})();
+
+
+</script><style>
+#dmfoot{width:100%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 20px;border-top:1px solid color-mix(in srgb,currentColor 22%,transparent);padding-top:12px;margin-top:10px;text-transform:none;font:400 12px/1.6 Arial,sans-serif;letter-spacing:.01em;color:inherit}
+#dmfoot div{display:flex;gap:6px 18px;flex-wrap:wrap}
+#dmfoot button,#dmprivacy button{background:none;border:0;border-radius:0;margin:0;min-height:36px;padding:4px 0;color:inherit;cursor:pointer;text-transform:none;font:inherit;letter-spacing:normal}
+#dmfoot button:hover,#dmprivacy a{text-decoration:underline;text-underline-offset:4px}
+#dmprivacy{position:fixed;inset:0;margin:auto;background:#f8f5ee;color:#302e2c;border:1px solid #8886;padding:clamp(20px,4vw,38px);width:min(92vw,580px);height:fit-content;max-height:86dvh;overflow:auto;text-align:left;font:15px/1.55 Arial,sans-serif;letter-spacing:normal;text-transform:none;border-radius:0;box-shadow:0 20px 90px #0004}
+#dmprivacy::backdrop{background:#12121799}
+#dmprivacy h2{font:600 26px/1.2 inherit;font-family:inherit;font-weight:600;font-size:26px;line-height:1.2;letter-spacing:-.03em;margin:16px 0;text-transform:none;color:inherit}
+#dmprivacy p{font:inherit;max-width:none;margin:12px 0;color:inherit}
+#dmprivacy a{color:inherit}
+#dmprivacy button{border:1px solid;padding:6px 14px;border-radius:0;margin:3px 8px 3px 0;font-size:14px}
+#dmprivacy .dmclose{float:right;margin:0}
+#dmprivacy label{display:flex;align-items:center;gap:9px;font:inherit;letter-spacing:normal;text-transform:none;color:inherit;margin:14px 0}
+#dmprivacy input{width:20px;height:20px;margin:0;accent-color:#302e2c}
+</style>
+<dialog id="dmprivacy" aria-labelledby="dmtitle"><button class="dmclose" type="button">Fechar ×</button><div style="font-size:12px;line-height:36px">FORME &nbsp; / &nbsp; Davi Marinho</div><h2 id="dmtitle"></h2><div id="dminfo"></div></dialog>
+<script>
+;(()=>{
+ const foot=document.querySelector('footer'),row=document.createElement('div'),box=document.getElementById('dmprivacy'),info=document.getElementById('dminfo')
+ row.id='dmfoot'
+ row.innerHTML='<span>© 2026 Davi Marinho. Todos os direitos reservados. Feito por Davi Marinho.</span><div><button>Cookies</button><button>Política de privacidade</button><button>LGPD</button></div>'
+ foot.append(row)
+ const texts=[
+ '<p>Este site não instala cookies de publicidade ou de análise e não usa rastreadores. As escolhas ficam na página atual. Este projeto não grava preferências em armazenamento persistente.</p>',
+ '<p>FORME é um projeto de portfólio de Davi Marinho. O formulário prepara uma mensagem no seu dispositivo. Copiar o texto não envia um pedido de visita. Evite incluir dados pessoais.</p><p>O código deste site não envia esses dados a um servidor. Na versão hospedada, o provedor pode registrar o IP e informações técnicas de acesso para entregar e proteger as páginas. Sites externos têm políticas próprias.</p><p>As marcas, imagens e bibliotecas de terceiros pertencem aos respectivos titulares.</p>',
+ '<p>A Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018) prevê direitos como confirmar o tratamento, consultar e corrigir dados e, nas hipóteses legais, solicitar sua eliminação. Quando o tratamento depender de consentimento, você pode revogá-lo.</p><p>Você pode limpar os campos e recarregar a página para reiniciar a experiência. Cópias, arquivos baixados e informações enviadas por você a outros serviços precisam ser gerenciados separadamente.</p><p><a href="https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm" target="_blank" rel="noopener noreferrer">Consultar a LGPD ↗</a></p>'
+ ]
+ box.querySelector('button').onclick=()=>box.close()
+ row.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{
+  document.getElementById('dmtitle').textContent=b.textContent
+  info.innerHTML=texts[i]+'<p>Responsável pelo projeto · <a href="https://github.com/DavMarinho" target="_blank" rel="noopener noreferrer">Davi Marinho ↗</a></p>'
+  
+  box.showModal();box.scrollTop=0
+ })
+})()
+</script>
+</body></html>
